@@ -1,5 +1,5 @@
 # Release Notes
-### Bitnobi TPL 2018 Pilot release
+### Bitnobi TPL 2019 Pilot release
 
 
 ### Overview:
