@@ -72,7 +72,7 @@ bitnobi /bin/bash
 Once you have executed the `docker run` command, your terminal will attach to a `bash` shell running in your new container. Any commands that you type now will be executed in the container.
 
 ### 5. Initialize Email Settings
-Bitnobi needs access to an SMTP email server to send email to a user the invokes the "forgot password" request. Bitnobi will otherwise run fine without this and you can skip this step if you not have an email server available. 
+Bitnobi needs access to an SMTP email server to send email to the user when a "forgot password" request is made. Bitnobi will otherwise run fine without this and you can skip this step if you not have an email server available. 
 Run the following command and it will prompt you for:
 * an "mail from" value (e.g. bitnobi@demo.bitnobi.com), 
 * the hostname or IP address of your SMTP server (e.g. demo.bitnobi.com)
@@ -80,7 +80,7 @@ Run the following command and it will prompt you for:
 ```
 ./email-init-env.sh
 ```
-This command will create the file `set_email_env.sh` which will be used by the `startScript.sh` command later. If you need to change the email server settings, you can run this command again and the next invocation of `startScript.sh` will pick up the new values.
+This command will create the file `set_email_env.sh` which will be used by the `startScript.sh` command later. Should you need to change the email server settings at some later date, you can run this command again and the next invocation of `startScript.sh` will pick up the new values.
 
 ### 6. Start Bitnobi Processes
 Now we need to start the Bitnobi processes in the container. Enter the following commands:
