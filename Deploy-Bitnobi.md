@@ -14,7 +14,7 @@
 * Ubuntu 18.04 preferred as a base Operating System.
 * Docker CE. Bitnobi is distributed as a docker image and so docker community edition must be installed on your target server. Docker installation instructions can be found at https://www.docker.com/get-docker .
 * make sure no other server processes are using ports 8000 and 8888. If Jupyter Notebook is installed on your server, it will likely use port 8888. Please either halt it or reconfigure it to use some other port.
-* access to an SMTP email server. Bitnobi needs to send an email for password reset requests. Instructions for installing a simple SMTP service on ubuntu can be found at https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-postfix-as-a-send-only-smtp-server-on-ubuntu-16-04 .
+* access to an SMTP email server. Bitnobi needs to send an email for password reset requests. Instructions for installing a simple SMTP service on ubuntu can be found at https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-postfix-as-a-send-only-smtp-server-on-ubuntu-16-04.
 
 # Deploy Bitnobi (default)
 By default, Bitnobi is bundled with a self-signed certificate to support HTTPS. These will generate browser warnings the first time that a user connects to your Bitnobi site. If you have a CA signed certificate, please see [this section](#deploy-bitnobi-ca-signed-cert) for the extra steps.
@@ -71,7 +71,18 @@ bitnobi /bin/bash
 
 Once you have executed the `docker run` command, your terminal will attach to a `bash` shell running in your new container. Any commands that you type now will be executed in the container.
 
-### 5. Start Bitnobi Processes
+### 5. Initialize Email Settings
+Bitnobi needs access to an SMTP email server to send email to a user the invokes the "forgot password" request. Bitnobi will otherwise run fine without this and you can skip this step if you not have an email server available. 
+Run the following command and it will prompt you for:
+* an "mail from" value (e.g. bitnobi@demo.bitnobi.com), 
+* the hostname or IP address of your SMTP server (e.g. demo.bitnobi.com)
+* port number for SMTP server. If you are using the default port (25) then you can leave this value blank.
+```
+./email-init-env.sh
+```
+This command will create the file `set_email_env.sh` which will be used by the `startScript.sh` command later. If you need to change the email server settings, you can run this command again and the next invocation of `startScript.sh` will pick up the new values.
+
+### 6. Start Bitnobi Processes
 Now we need to start the Bitnobi processes in the container. Enter the following commands:
 ```
 cd /home/Bitnobi-V1
@@ -98,10 +109,10 @@ fd816960b403        bitnobi             "/bin/bash"         4 minutes ago       
 e3c8952f0236        hello-world         "/hello"            18 hours ago        Exited (0) 18 hours ago                                                    infallible_wiles
 ```
 
-### 6. Open Bitnobi UI
+### 7. Open Bitnobi UI
 Now open a Chrome browser and navigate to `https://<server name>:8000`. This should open the Bitnobi main page. Please note that because you are using a self-signed certificate the browser will generate warnings the first time that you access the Bitnobi site.
 
-### 7. Create Admin User
+### 8. Create Admin User
 The first user to sign up to Bitnobi will become the `admin` user. Please sign up now and define a username and password for the admin user.
 
 # Deploy Bitnobi (CA signed cert)
@@ -129,7 +140,9 @@ bitnobi /bin/bash
 ```
 This will over-ride the default self-signed certificate in the Bitnobi image with your signed CA certificate.
 
-For step 5 (Start Bitnobi Processes) call the `vault-init.sh` with your Certificate domain name as a parameter before calling `startScript.sh`. For example if we have the subdomain name "demo.bitnobi.com" the steps would be
+Follow step 5 (Initialize Email Settings) as usual.
+
+For step 6 (Start Bitnobi Processes) call the `vault-init.sh` with your Certificate domain name as a parameter before calling `startScript.sh`. For example if we have the subdomain name "demo.bitnobi.com" the steps would be
 ```
 cd /home/Bitnobi-V1
 ./vault-init.sh demo.bitnobi.com
