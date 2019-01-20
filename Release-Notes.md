@@ -6,28 +6,28 @@
 This distribution of Bitnobi software is intended for customer pilot deployments. The expectation is that the customer will use it for about a month for testing & evaluation and then will undeploy it.
 This distribution is not intended for extended enterprise use. 
 
-* For deployment instructions, please see the wiki: https://github.com/bitnobi/BitnobiDec2018Pilot/wiki
+* For deployment instructions, please see the wiki: https://github.com/bitnobi/BitnobiTPL2019Pilot/wiki
 * For customer support issues, please contact: hassan@bitnobi.com
 
 
 ### Key features
-* the focus of this release is to support federation of multiple Bitnobi servers. A workflow running on one Bitnobi server can merge data from one or more external Bitnobi servers with access controlled through policies.
 * attribute based policies to control data sharing in a multi-tenant data ecosystem.
 * workflows perform a sequence of operations to assemble the data to be shared.
 * graphical workflow editor 
 * workflow operations extensible through Python to support packages such as Tensorflow
 * basic data visualization and charting built in.
-* supports data sources from SQL databases (currently MySQL), CSV files and JSON files.
+* supports data sources from SQL databases (currently MySQL, SQL Server and Azure SQL Database), CSV files and JSON files.
 * interfaces to external packages such as Watson Analytics for data visualization, and Jupyter Notebooks for algorithm exploration.
+* supports federation of multiple Bitnobi servers. A workflow running on one Bitnobi server can merge data from one or more external Bitnobi servers with access controlled through policies.
 * maintains audit log of user actions and datasource accesses. Audit log is accessible by admin user only. Audit log can  be used as a datasource in a workflow for log analysis.
-
+* uses Hashicorp Vault for storing remote Bitnobi passwords and SQL datasource passwords.
 
 
 ### Recent changes
-* admin UI functionality for creating, editing and testing connections to external Bitnobi servers.
-* new ExternalDS (External Data Source), DataMover and Union workflow elements.
-* audit log records accesses from external Bitnobi servers along with remote hostname and userid.
-* uses Hashicorp Vault for storing remote Bitnobi passwords.
+* UI functionality for SQL connection profiles to hold SQL type, host, port, userid and password, as well as testing connection to a remote SQL server.
+* added support for SQL Server and Azure SQL Database
+* fixed issue with "forgot password" functionality
+
 
 
 ### Known limitations
