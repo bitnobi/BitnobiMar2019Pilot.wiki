@@ -15,7 +15,7 @@
 * Docker CE. Bitnobi is distributed as a docker image and so docker community edition must be installed on your target server. Docker installation instructions can be found at https://www.docker.com/get-docker .
 * make sure no other server processes are using ports 8000 and 8888. If Jupyter Notebook is installed on your server, it will likely use port 8888. Please either halt it or reconfigure it to use some other port.
 * access to an SMTP email server. Bitnobi needs to send an email for password reset requests. Instructions for installing a simple SMTP service on ubuntu can be found at https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-postfix-as-a-send-only-smtp-server-on-ubuntu-16-04.
-* (optional) Certificate signed by a CA authority for the domain name being used by the Bitnobi installation. Default deployment uses a self-signed certificate.
+* (optional) Certificate signed by a CA authority for the domain name being used by the Bitnobi server. Default deployment uses a self-signed certificate.
 
 # Deploy Bitnobi (default)
 By default, Bitnobi is bundled with a self-signed certificate to support HTTPS. These will generate browser warnings the first time that a user connects to your Bitnobi site. If you have a CA signed certificate, please see [this section](#deploy-bitnobi-ca-signed-cert) for the extra steps.
