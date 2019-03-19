@@ -29,7 +29,7 @@ This distribution is not intended for extended enterprise use.
 * added support for SQL Server and Azure SQL Database
 * fixed issue with "forgot password" functionality
 * usability improvements for policy-related functionality
-
+* performance improvements for workflow execution, especially with datasets with >100k rows.
 
 
 ### Known limitations
