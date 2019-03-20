@@ -36,7 +36,7 @@ This distribution is not intended for extended enterprise use.
 * the distribution installs everything into a single docker container. 
 * designed to have up to 20 users with max of 5 users simultaneously signed in and actively using Bitnobi. 
 * has been load tested with 8 users simultaneously running workflows with 100K row data sources. 
-* workflows support a maximum data set size of about 1 million rows. 
-* has datasource drivers for MySQL relational database, CSV and JSON files.
+* workflows support a maximum data set size in excess of 1 million rows. 
+* has datasource drivers for MySQL, SQL Server and Azure SQL relational database, CSV and JSON files.
 * Watson Analytics functionality requires the user to have a valid license for the Watson Analytics web site.
 * all Bitnobi users share a single Jupyter Notebooks instance.
