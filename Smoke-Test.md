@@ -37,7 +37,7 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * press "Execute". should see output in console.
 * press "Save", should exit back to workflow editor
 * press "Apply Python". Preview should show two columns "name" and "id" with 2 rows.
-* connect to Result, attach default policy and press "Apply"
+* connect to Result and press "Apply"
 * save and run workflow.
 * verify that workflow runs to completion.
 
