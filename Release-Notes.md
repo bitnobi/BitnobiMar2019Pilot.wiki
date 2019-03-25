@@ -6,7 +6,7 @@
 This distribution of Bitnobi software is intended for customer pilot deployments. The expectation is that the customer will use it for about a month for testing & evaluation and then will undeploy it.
 This distribution is not intended for extended enterprise use. 
 
-* For deployment instructions, please see the wiki: https://github.com/bitnobi/BitnobiTPL2019Pilot/wiki
+* For deployment instructions, please see the wiki: https://github.com/bitnobi/BitnobiMar2019Pilot/wiki
 * For customer support issues, please contact: hassan@bitnobi.com
 
 
