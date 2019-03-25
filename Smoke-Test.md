@@ -4,6 +4,7 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * visibility of dashboard
 * workflow server and execution of workflow
 * audit log server
+* open policy engine
 * python code in workflow
 * Jupyter Notebook integration
 * Watson integration
@@ -24,7 +25,14 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * verify that workflow runs to completion.
 * open workflow, Apply AuditLog and look at preview to verify that workflow start/end recorded.
 
-### 4. create a workflow "python test": AuditLog -> Python -> Result
+### 4. create a workflow "sharing test": Datasource -> Result
+* verify that initially no datasources are available. 
+* exit workflow editor, click on workflow named "audit log",
+* click on "Attach Policies" button and use dialog box to select "Default Policy for Root User" and click "Save" button
+* edit workflow "sharing test", delete old Datasource element and drag in a new one.
+* "audit log" should now be available as a data source.
+
+### 5. create a workflow "python test": AuditLog -> Python -> Result
 * open Python editor, add in sample template
 * press "Execute". should see output in console.
 * press "Save", should exit back to workflow editor
@@ -33,13 +41,13 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * save and run workflow.
 * verify that workflow runs to completion.
 
-### 5. create a report "python test", using "python test" result set
+### 6. create a report "python test", using "python test" result set
 * create a bar chart
 * select "name" for x axis, "id" for y axis
 * select "sum" for Metric
 * should show justin as 1, john as 2.
 
-### 6. create a Jupyter Notebook named "jupyter test"
+### 7. create a Jupyter Notebook named "jupyter test"
 * set Jupyter directory = "bitnobi"
 * set Jypyter file name = "test.csv"
 * set Workflow = "audit log test"
@@ -52,7 +60,7 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * Jupyter notbook screen presented. Navigate to the "bitnobi" directory and verify that "test.csv" is present.
 * log out of Jupyter Notebooks and close the "Jupyter Notebook" tab in the browser.
 
-### 7. Upload to Watson Analytics (requires a Watson account & credentials)
+### 8. Upload to Watson Analytics (requires a Watson account & credentials)
 * click on "Hello admin user" menu, select "Register Watson"
 * enter your Watson credentials
 * go to the "Watson Analytics" page
@@ -62,4 +70,4 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * enter your password and sign in.
 * should now see your data uploaded into Watson Analytics
 
-### 8. signout as admin.
+### 9. signout as admin.
