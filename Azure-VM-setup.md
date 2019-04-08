@@ -49,4 +49,36 @@ Accelereated networking: off
 Load Balancing: No
 ```
 
-### 5. 
+### 5. Management:
+In the `Management` section enter the following:
+```
+Enable basic plan for free: Yes
+
+Monitoring: 
+Boot diagnostics: On
+OS guest diagnostics: Off
+Diagnostics storage account: bitnobitestdiag
+
+Identity: off
+Auto-shutdown: off
+Backup: off
+```
+
+### 6. Review and Create
+* Review the parameters and press `Create`.
+* trial deployment took about 2 minutes.
+
+Once the VM is created, go to the `Networking` section of the VM, press the `Add inbound port rule` and enter:
+```
+Destination port ranges: 8000
+Protocol: TCP
+Action: Allow
+Name: Bitnobi
+```
+Press the `Save` button and then add another rule:
+```
+Destination port ranges: 8888
+Protocol: TCP
+Action: Allow
+Name: Jupyter-notebooks
+```
