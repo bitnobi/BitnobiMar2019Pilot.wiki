@@ -22,13 +22,31 @@ Inbound port rules:
 SSH(22)  - to allow remotely connecting to the VM once it is started
 ```
 
-### 3. Storage
-in the **Storage** section enter the following:
+### 3. Disks
+in the **Disks** section enter the following:
 ```
-Create a new disk
+OS disk type: Premium SSD
+```
+Press the link `Create and attach a new disk` and enter the following:
+```
 Disk type: Standard HDD
 Name: bitnobi-1_DataDisk_0
-Size (GiB): 30
+Size (GiB): 80
 Source type: None (empty disk)
 ```
 
+### 4. Networking:
+in the **Networking** section enter the following:
+```
+Virtual network: Bitnobi-test-vnet
+Subnet: default (10.0.0.0/24)
+Public IP: bitnobi-1-ip
+
+NIC network security group: Basic
+Public inbound ports: Allow selected ports
+Select inbound ports: SSH
+Accelereated networking: off
+Load Balancing: No
+```
+
+### 5. 
