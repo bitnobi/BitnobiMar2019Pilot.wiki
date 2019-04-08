@@ -67,7 +67,9 @@ Backup: off
 ### 6. Review and Create
 * Review the parameters and press `Create`.
 * trial deployment took about 2 minutes.
+* note down the IP address for your new VM. This will be needed to connect up to SSH.
 
+### 7. Open more ports
 Once the VM is created, go to the `Networking` section of the VM, press the `Add inbound port rule` and enter:
 ```
 Destination port ranges: 8000
@@ -82,3 +84,8 @@ Protocol: TCP
 Action: Allow
 Name: Jupyter-notebooks
 ```
+
+### 8. Log into the new VM
+Use SSH (e.g. with the `putty` application on Windows, or `terminal` and `ssh` on Mac) to log into your new VM. Now you can continue with the Bitnobi deployment instructions in the [[Deploy Bitnobi]] page.
+
+Note that your user directory will have its home in the allocated data drive (80 GB), so there no further mapping of drives should be necessary.
