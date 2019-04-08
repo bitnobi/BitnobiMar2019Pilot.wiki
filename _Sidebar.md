@@ -2,6 +2,7 @@
 * [[License]]
 * Deploy and Admin
   * [[Deploy Bitnobi|Deploy Bitnobi]]
+    * [[Azure VM setup]]
   * [[Smoke Test]]
   * [[Federation Smoke Test]]
   * [[Start and Stop Bitnobi|Start and Stop Bitnobi]]
