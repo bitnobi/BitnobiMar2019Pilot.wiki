@@ -119,7 +119,11 @@ where `columnName` is the name of a column in the dataset and `value` is some ca
 ```
 followed by a Reduce function like:
 ```
-    return Array.sum(values);
+    var sum = 0;
+    for (var i = 0; i < values.length; i++) {
+        sum += values[i];
+    }
+    return sum;
 ```
 This will result in a data set with the "id" column listing a first name and the "value" column containing the number of times that first name was in the input dataset.
 
