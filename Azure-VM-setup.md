@@ -90,4 +90,11 @@ Use SSH (e.g. with the `putty` application on Windows, or `terminal` and `ssh` o
 
 Note that your user directory will have its home in the allocated data drive (80 GB).
 By default, Docker stores its images and containers in /var/lib/docker/containers.
+Execute the following commands to verify that this is in your data drive:
+```
+cd /var/lib/docker
+df -H .
+```
+This drive should indicate a total size of 80 GB.
+
 
