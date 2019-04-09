@@ -88,4 +88,6 @@ Name: Jupyter-notebooks
 ### 8. Log into the new VM
 Use SSH (e.g. with the `putty` application on Windows, or `terminal` and `ssh` on Mac) to log into your new VM. Now you can continue with the Bitnobi deployment instructions in the [[Deploy Bitnobi]] page.
 
-Note that your user directory will have its home in the allocated data drive (80 GB), so there no further mapping of drives should be necessary.
+Note that your user directory will have its home in the allocated data drive (80 GB).
+By default, Docker stores its images and containers in /var/lib/docker/containers.
+
