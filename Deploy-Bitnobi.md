@@ -9,6 +9,7 @@
 * minimum of 2 CPU cores, 8GB RAM, 80GB disk space. Can be a VM.
 * static IP address or fixed domain name.
 * port 8000 and 8888 must be opened to the network (e.g. via `iptables`). Bitnobi UI uses these ports. If you are running Bitnobi in a VM, you may need to also set up "Port Forwarding" for these two ports.
+* instructions for creating an Azure VM for a Bitnobi Pilot can be found [[here|Azure VM setup]]
 
 # Software Prerequisites
 * Ubuntu 18.04 preferred as a base Operating System.
@@ -16,7 +17,7 @@
 * make sure no other server processes are using ports 8000 and 8888. If Jupyter Notebook is installed on your server, it will likely use port 8888. Please either halt it or reconfigure it to use some other port.
 * access to an SMTP email server. Bitnobi needs to send an email for password reset requests. Instructions for installing a simple SMTP service on ubuntu can be found at https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-postfix-as-a-send-only-smtp-server-on-ubuntu-16-04.
 * (optional) Certificate signed by a CA authority for the domain name being used by the Bitnobi server. Default deployment uses a self-signed certificate.
-* instructions for creating an Azure VM for a Bitnobi Pilot can be found [[here|Azure VM setup]]
+
 
 # Deploy Bitnobi (default)
 By default, Bitnobi is bundled with a self-signed certificate to support HTTPS. These will generate browser warnings the first time that a user connects to your Bitnobi site. If you have a CA signed certificate, please see [this section](#deploy-bitnobi-ca-signed-cert) for the extra steps.
