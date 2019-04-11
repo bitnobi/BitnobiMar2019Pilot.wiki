@@ -1,4 +1,4 @@
-Here are the steps and parameters used to create an Azure VM for deploying Bitnobi during April, 2019.
+Here are the steps and parameters used to create an Azure VM for deploying Bitnobi during April, 2019. The cost for running this VM for two days (mostly idle) was around $5 CAD.
 
 ### 1. Start:
 * log into https://portal.azure.com with your Azure account
