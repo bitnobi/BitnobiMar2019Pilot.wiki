@@ -162,6 +162,6 @@ io.writeOutput(['john','2'])
 *** 
 # Result
 ## Result
-* Each `Result` must have one or more `Policies` attached to it and the result is shared with users that match one of the policies.
+* There must be exactly one `Result` element to indicate the end of the workflow.
 
 
