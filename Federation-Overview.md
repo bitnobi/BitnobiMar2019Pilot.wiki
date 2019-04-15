@@ -1,4 +1,4 @@
-The focus of this release is to support federation of multiple Bitnobi servers. A Bitnobi user logged into one Bitnobi server (Originating Bitnobi) can create a workflow that can merge data from one or more Remote Bitnobi servers with access controlled through policies. Below is an example of Bitnobi in Org1 configured to access data from Bitnobis in Org2 and Org3.
+The focus of the December 2018 Release is to support federation of multiple Bitnobi servers. A Bitnobi user logged into one Bitnobi server (Originating Bitnobi) can create a workflow that can merge data from one or more Remote Bitnobi servers with access controlled through policies. Below is an example of Bitnobi in Org1 configured to access data from Bitnobis in Org2 and Org3.
 
 [[images/bitnobi-federation-overview1.png]]
 
