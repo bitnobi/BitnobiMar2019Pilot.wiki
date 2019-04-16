@@ -60,7 +60,7 @@ Only those results where the a policy matches your user attributes will appear i
 
 ## Jupyter
 * if you use the bundled Jupyter Notebooks application to push data to Bitnobi, the available data sets will appear in a drop down listbox in the properties pane.
-* the bundled Jupyter Notebooks contains a custom Python module named `Bitnobi` that has a helper class`Api` with a function `upload` that can be used to push Python data into a Bitnobi result set. Here is a sample python notebook [[samplejupyterscript]] that uses this function and here is some sample data [[test3.csv]].
+* the bundled Jupyter Notebooks contains a custom Python module named `Bitnobi` that has a helper class`Api` with a function `upload` that can be used to push Python data into a Bitnobi result set. Here is a sample python notebook [[samplejupyterscript]] that demonstrates this function.
 
 ## SQL
 * allows connecting to and querying an external MySQL database to use as a datasource
