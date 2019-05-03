@@ -71,3 +71,6 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * should now see your data uploaded into Watson Analytics
 
 ### 9. signout as admin.
+
+### 10. Perform a Backup and Restore
+
