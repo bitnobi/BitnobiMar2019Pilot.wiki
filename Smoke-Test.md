@@ -73,4 +73,17 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 ### 9. signout as admin.
 
 ### 10. Perform a Backup and Restore
+* SSH to the server running Bitnobi.
+* attach to the Bitnobi container and halt all Bitnobi processes with `pm2 delete all` but stay attached to the container and stay in directory /home/Bitnobi-V1.
+* run `./bitnobiBackup.sh`. This will create a new sub-directory under "/home/Bitnobi-V1/backup" and use the current date and time in the subdirectory name.
+* run `exit` to stop the container and return to host OS.
+* remove the docker container with `docker rm demo.bitnobi.com:5043/bitnobi-xxx-2019-pilot`
+* start up a new container as in previous deployment
+run `./bitnobiRestore.sh` specifying the backup sub-directory that was created earlier. For example `./bitnobiRestore.sh backup/backup-20190503_1218`
+* run `./startScript.sh`
+* detach from the container and leave it running using the `CTRL-p CTRL-q` key sequence.
+* go back to your browser session and refesh the page.
+* login as admin user and verify that all previously created workflows are still present.
+
+
 
