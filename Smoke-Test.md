@@ -8,6 +8,7 @@ This set of tests should be run after Bitnobi is deployed to a new server to ver
 * python code in workflow
 * Jupyter Notebook integration
 * Watson integration
+* backup and restore scripts
 
 ### 1. Direct browser to Bitnobi server
 * verify that https: is being used and http: is denied
