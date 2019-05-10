@@ -19,7 +19,7 @@ Here are the elements available in the Reports editor:
 
 [[images/scatter plot - movie industry.png]]
 
-example using movies data: [[sample-data/movies - dispersions.csv]]
+example using movies data: [[movies_data]]
 
 | input variable | column name |
 |----|----|
