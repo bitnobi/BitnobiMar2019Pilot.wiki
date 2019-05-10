@@ -12,5 +12,6 @@
   * [[Tutorial videos]]
   * [[Federation Overview]]
   * [[Workflow Elements]]
+  * [[Report Charts]]
   * [[Sample data files]]
 
