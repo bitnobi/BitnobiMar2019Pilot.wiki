@@ -19,7 +19,7 @@ Here are the elements available in the Reports editor:
 
 [[images/scatter plot - movie industry.png]]
 
-example using movies data: [[movies_data.csv]]
+Here is a copy of the data used to create the above example: [[movies_data.csv]]
 
 | input variable | column name |
 |----|----|
@@ -29,4 +29,20 @@ example using movies data: [[movies_data.csv]]
 |Data Series: Y | production budget |
 |Size | Box Office |
 
+***
 
+### Line Focus Chart
+
+[[images/line focus chart - music industry data.png]]
+
+Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]]
+
+| input variable | column name |
+|----|----|
+|Key Group | media |
+|Data Series: X | year |
+|X column type | date |
+|Data Series: Y | market share |
+|Metric  |  average |
+
+***
