@@ -1,5 +1,4 @@
-Bitnobi has a basic reporting package to allow visualizing the result sets created after running a workflow.
-
+Bitnobi has a basic reporting package to let you visualize the data resulting from running a workflow.
 
 Here are the elements available in the Reports editor:
 
