@@ -9,10 +9,10 @@ Here are the elements available in the Reports editor:
 | [Scatter Plot Chart](#scatter-plot-chart) | displays a set of circles with one variable assigned to X, another to Y and a third to control circle size  |
 | [Line Focus Chart](#line-focus-chart) | traditional x-y plot |
 | [Donut Chart](#donut-chart) | displays % of total for each category |
-| Discrete Bar Chart | presents grouped data with rectangular bars with heights proportional to the values that they represent.|
-| Map Chart | uses Google Maps to display either heatmap or markers |
-| Range Picker | provides a slider so that user can filter data interactively |
-| Text Box | lets the user add text descriptions, HTML links and images to the report |
+| [Discrete Bar Chart](#discrete-bar-chart) | presents grouped data with rectangular bars with heights proportional to the values that they represent.|
+| [Map Chart](#map-chart) | uses Google Maps to display either heatmap or markers |
+| [Range Picker](#range-picker) | provides a slider so that user can filter data interactively |
+| [Text Box](#text-box) | lets the user add text descriptions, HTML links and images to the report |
 
 ***
 
@@ -76,4 +76,40 @@ Here are the parameters used to define the chart:
 | Data Series: Y | Box Office (millions) |
 | Metric | sum |
 
+***
+
+### Map Chart
+
+[[images/map chart - mlocation data.png]]
+
+Here is a copy of the data used to create the above example: [[mlocation1.json]].  
+Here are the parameters used to define the chart:
+
+| input variable | column name |
+|----|----|
+| Type: | heatmap |
+| Lattitude: | lattitude |
+| Longitude: | longitude |
+| Data: | deviceName |
+
+***
+
+### Range Picker
+
+[[images/Range Picker - music industry data.png]]
+
+In this example, we use the Range Picker to control the Year range for music industry data displayed in a Line Focus Chart. Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]].  
+Here are the parameters used to define the chart:
+
+| input variable | column name |
+|----|----|
+| Range Source: | Year |
+| Range Type: | date |
+
+### Text Box
+
+[[images/Text Box - example.png]]
+
+This lets the user add text descriptions, HTML links and images to the report.
+The text can be rendered in with a number of pre-defined types and formats.
 
