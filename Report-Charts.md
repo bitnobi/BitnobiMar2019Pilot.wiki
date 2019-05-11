@@ -4,10 +4,11 @@
 Here are the elements available in the Reports editor:
 
 | Element Type | Comments |
-|----|----|----|
+|----|----|
 | Group | allows grouping charts, with data filtered by simple where clauses on columns. Group membership indicated by background colour. |
 | [Scatter Plot Chart](#scatter-plot-chart) | displays a set of circles with one variable assigned to X, another to Y and a third to control circle size  |
-| Donut Chart | displays % of total as for each category |
+| [Line Focus Chart](#line-focus-chart) | traditional x-y plot |
+| [Donut Chart](#donut-chart) | displays % of total as for each category |
 | Discrete Bar Chart | presents grouped data with rectangular bars with heights proportional to the values that they represent.|
 | Map Chart | uses Google Maps to display either heatmap or markers |
 | Range Picker | provides a slider so that user can filter data interactively |
@@ -15,7 +16,7 @@ Here are the elements available in the Reports editor:
 
 ***
 
-### Scatter Plot Chart
+### Scatter Plot Chart <a name="scatter-plot-chart"></a>
 
 [[images/scatter plot - movie industry.png]]
 
@@ -46,3 +47,14 @@ Here is a copy of the data used to create the above example: [[music_industry_ti
 |Metric  |  average |
 
 ***
+
+### Donut Chart
+
+[[images/donut chart - movies by genre.png]]
+
+Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]]
+
+| input variable | column name |
+|----|----|
+|Data Series: | Genre |
+
