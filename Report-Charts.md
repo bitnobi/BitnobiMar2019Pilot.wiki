@@ -53,7 +53,7 @@ Here are the parameters used to define the chart:
 
 [[images/donut chart - movies by genre.png]]
 
-Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]].  
+Here is a copy of the data used to create the above example: [[movies_data.csv]].  
 Here are the parameters used to define the chart:
 
 | input variable | column name |
