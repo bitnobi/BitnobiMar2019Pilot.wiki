@@ -108,7 +108,7 @@ Here are the parameters used to define the chart:
 
 ### Text Box
 
-[[images/text box - example.png]]
+[[images/text box example.png]]
 
 This lets the user add text descriptions, HTML links and images to the report.
 The text can be rendered in with a number of pre-defined types and formats.
