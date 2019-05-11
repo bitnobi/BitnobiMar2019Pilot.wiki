@@ -8,7 +8,7 @@ Here are the elements available in the Reports editor:
 | Group | allows grouping charts, with data filtered by simple where clauses on columns. Group membership indicated by background colour. |
 | [Scatter Plot Chart](#scatter-plot-chart) | displays a set of circles with one variable assigned to X, another to Y and a third to control circle size  |
 | [Line Focus Chart](#line-focus-chart) | traditional x-y plot |
-| [Donut Chart](#donut-chart) | displays % of total as for each category |
+| [Donut Chart](#donut-chart) | displays % of total for each category |
 | Discrete Bar Chart | presents grouped data with rectangular bars with heights proportional to the values that they represent.|
 | Map Chart | uses Google Maps to display either heatmap or markers |
 | Range Picker | provides a slider so that user can filter data interactively |
@@ -20,7 +20,8 @@ Here are the elements available in the Reports editor:
 
 [[images/scatter plot - movie industry.png]]
 
-Here is a copy of the data used to create the above example: [[movies_data.csv]]
+Here is a copy of the data used to create the above example: [[movies_data.csv]].  
+Here are the parameters used to define the chart:
 
 | input variable | column name |
 |----|----|
@@ -36,7 +37,8 @@ Here is a copy of the data used to create the above example: [[movies_data.csv]]
 
 [[images/line focus chart - music industry data.png]]
 
-Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]]
+Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]].  
+Here are the parameters used to define the chart:
 
 | input variable | column name |
 |----|----|
@@ -52,9 +54,26 @@ Here is a copy of the data used to create the above example: [[music_industry_ti
 
 [[images/donut chart - movies by genre.png]]
 
-Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]]
+Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]].  
+Here are the parameters used to define the chart:
 
 | input variable | column name |
 |----|----|
 |Data Series: | Genre |
+
+***
+
+### Discrete Bar Chart
+
+[[images/discrete bar chart - movie box office receipts by genre.png]]
+
+Here is a copy of the data used to create the above example: [[movies_data.csv]].  
+Here are the parameters used to define the chart:
+
+| input variable | column name |
+|----|----|
+| Data Series: X | Genre |
+| Data Series: Y | Box Office (millions) |
+| Metric | sum |
+
 
