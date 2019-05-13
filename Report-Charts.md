@@ -22,11 +22,11 @@ Here are the elements available in the Reports editor:
 Here is a copy of the data used to create the above example: [[movies_data.csv]].  
 Here are the parameters used to define the chart:
 
-| chart parameter| parameter description | data column used in example|
+| Chart parameter| Parameter description | Data column or value used in example|
 |----|----|----|
 |Key Group (colour) |data values will be grouped by this data column and displayed with a common colour | genre |
 |Data Series: X | data column to use on horizontal axis.  | rating |
-|X column type | data type for horizontal axis. Can be either number or date | numeric |
+|X column type | data type for horizontal axis. Can be either date or number. | number |
 |Data Series: Y | data column to used for vertical axis. Must be numeric | production budget |
 |Size |data column to set diameter of dot. Must be numeric | Box Office |
 
@@ -39,11 +39,11 @@ Here are the parameters used to define the chart:
 Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]].  
 Here are the parameters used to define the chart:
 
-| chart parameter| parameter description | data column used in example|
+| Chart parameter| Parameter description | Data column or value used in example|
 |----|----|----|
 |Key Group | data column to use for grouping data. A line with a different colour is generated for each group  | media |
 |Data Series: X | data column to use on horizontal axis.  | year |
-|X column type | data type for horizontal axis. Can be either number or date |date |
+|X column type | data type for horizontal axis. Can be either date or number. |date |
 |Data Series: Y | data column to used for vertical axis. Must be numeric |market share |
 |Metric  | how to aggregate data if there are multiple values for the same X coordinate. can be average, sum or count | average |
 
@@ -56,7 +56,7 @@ Here are the parameters used to define the chart:
 Here is a copy of the data used to create the above example: [[movies_data.csv]].  
 Here are the parameters used to define the chart:
 
-| chart parameter| parameter description | data column used in example|
+| Chart parameter| Parameter description | Data column or value used in example|
 |----|----|----|
 |Data Series: | data column to use for grouping. Number of data points are counted and displayed as a percentage of total. | Genre |
 
@@ -69,7 +69,7 @@ Here are the parameters used to define the chart:
 Here is a copy of the data used to create the above example: [[movies_data.csv]].  
 Here are the parameters used to define the chart:
 
-| chart parameter| parameter description | data column used in example|
+| Chart parameter| Parameter description | Data column or value used in example|
 |----|----|----|
 | Data Series: X |data column to use on horizontal axis. | Genre |
 | Data Series: Y | data column to used for vertical axis. Must be numeric | Box Office (millions) |
@@ -100,7 +100,7 @@ Here are the parameters used to define the chart:
 In this example, we use the Range Picker to control the Year range for music industry data displayed in a Line Focus Chart. Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]].  
 Here are the parameters used to define the chart:
 
-| Chart parameter| Parameter description | Data column used in example|
+| Chart parameter| Parameter description | Data column or value used in example|
 |----|----|----|
 | Range Source: |data column to filter | Year |
 | Range Type: |data type of column. Must be date or number. | date |
