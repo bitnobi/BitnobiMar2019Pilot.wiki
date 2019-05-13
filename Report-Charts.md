@@ -69,11 +69,11 @@ Here are the parameters used to define the chart:
 Here is a copy of the data used to create the above example: [[movies_data.csv]].  
 Here are the parameters used to define the chart:
 
-| input variable | column name |
-|----|----|
-| Data Series: X | Genre |
-| Data Series: Y | Box Office (millions) |
-| Metric | sum |
+| chart parameter| parameter description | data column used in example|
+|----|----|----|
+| Data Series: X |data column to use on horizontal axis. | Genre |
+| Data Series: Y | data column to used for vertical axis. Must be numeric | Box Office (millions) |
+| Metric |how to aggregate Y data if there are multiple values for the same X value. can be average, sum or count | sum |
 
 ***
 
@@ -84,12 +84,12 @@ Here are the parameters used to define the chart:
 Here is a copy of the data used to create the above example: [[mlocation1.json]].  
 Here are the parameters used to define the chart:
 
-| input variable | column name |
-|----|----|
-| Type: | heatmap |
-| Lattitude: | lattitude |
-| Longitude: | longitude |
-| Data: | deviceName |
+| Chart parameter| Parameter description | Data column used in example|
+|----|----|----|
+| Type: | how to mark the data points on the map. Can be markers or heatmap. | heatmap |
+| Lattitude: | data column to use to provide lattitude. |lattitude |
+| Longitude: | data column to use to provide longitude. |longitude |
+| Data: | data column to use as text in pop up tag for markers. |deviceName |
 
 ***
 
@@ -100,10 +100,10 @@ Here are the parameters used to define the chart:
 In this example, we use the Range Picker to control the Year range for music industry data displayed in a Line Focus Chart. Here is a copy of the data used to create the above example: [[music_industry_time_series.csv]].  
 Here are the parameters used to define the chart:
 
-| input variable | column name |
-|----|----|
-| Range Source: | Year |
-| Range Type: | date |
+| Chart parameter| Parameter description | Data column used in example|
+|----|----|----|
+| Range Source: |data column to filter | Year |
+| Range Type: |data type of column. Must be date or number. | date |
 
 ### Text Box
 
