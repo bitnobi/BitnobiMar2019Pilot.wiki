@@ -56,9 +56,9 @@ Here are the parameters used to define the chart:
 Here is a copy of the data used to create the above example: [[movies_data.csv]].  
 Here are the parameters used to define the chart:
 
-| input variable | column name |
-|----|----|
-|Data Series: | Genre |
+| chart parameter| parameter description | data column used in example|
+|----|----|----|
+|Data Series: | data column to use for grouping values. Values are added together and displayed as a percentage of total. | Genre |
 
 ***
 
