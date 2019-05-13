@@ -58,7 +58,7 @@ Here are the parameters used to define the chart:
 
 | chart parameter| parameter description | data column used in example|
 |----|----|----|
-|Data Series: | data column to use for grouping values. Values are added together and displayed as a percentage of total. | Genre |
+|Data Series: | data column to use for grouping. Number of data points are counted and displayed as a percentage of total. | Genre |
 
 ***
 
