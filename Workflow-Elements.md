@@ -20,7 +20,7 @@ Below is a summary of the element types. Clicking on the element name will jump 
 | |[Alter](#alter)| allows disabling fields, renaming fields and changing field datatype| |
 | |[Custom Query](#custom-query)| allows user to create a Javascript function to modify the row contents or create new columns. |
 | |[Data Mover](#data-mover) |moves temporary data from a remote Bitnobi server to the current server. |
-| |[Group](#group)| |
+| |[Group](#group)| group rows that have the same values into summary rows and perform an aggregation on one of the columns.|
 | |[Join](#join)| combines two data flows based on the common columns in the two flows (like a SQL inner join)|
 | |[MapReduce](#mapreduce)| a data processing paradigm for condensing large volumes of data into useful aggregated results. |
 | |[Python](#python)| allows the user to create a Python function to modify the row contents or create new rows. |
@@ -95,6 +95,9 @@ Only those results where the a policy matches your user attributes will appear i
 * typically a Data Mover element is placed before a Join or Union element to allow merging data across servers. 
 
 ## Group
+* groups rows that have the same values into summary rows, like "find the number of customers in each country". 
+* in the properties pane, select the columns that you wish to group by, then an aggregation functions and the column to aggregate. 
+* for example if you have a dataset listing customers along with a country column, then if you GroupBy "Country" and select the aggregation function "count", the result will be a dataset with the columns "Country" and "count". If you have a dataset listing customer transactions with columns for "timestamp", "Customer name", "amount", you can find the average sale per customer by doing a GroupBy "Customer name", select aggregation function "avg" and field "amount".
 
 ## Join
 * takes two data flow inputs and generates an output that is an "inner join" of the two data sets.
