@@ -75,7 +75,7 @@ bitnobi /bin/bash
 Once you have executed the `docker run` command, your terminal will attach to a `bash` shell running in your new container. Any commands that you type now will be executed in the container.
 
 ### 5. Initialize Email Settings
-Bitnobi needs access to an SMTP email server to send email to the user when a "forgot password" request is made. Bitnobi will otherwise run fine without this and you can skip this step if you not have an email server available. 
+Bitnobi needs access to an SMTP email server to send email to the user when a "forgot password" request is made. Bitnobi will otherwise run fine without this and you can skip this step if you do not have an email server available. 
 Run the following command and it will prompt you for:
 * an "mail from" value (e.g. bitnobi@demo.bitnobi.com), 
 * the hostname or IP address of your SMTP server (e.g. demo.bitnobi.com)
