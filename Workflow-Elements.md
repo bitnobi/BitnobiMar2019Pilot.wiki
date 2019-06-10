@@ -95,9 +95,10 @@ Only those results where the a policy matches your user attributes will appear i
 * typically a Data Mover element is placed before a Join or Union element to allow merging data across servers. 
 
 ## Group
-* groups rows that have the same values into summary rows, like "find the number of customers in each country". 
+* groups rows that have the same values into summary rows, like "find the number of customers in each country". An aggregate function (count, max, min, sum, avg) is used to group the result-set by one or more columns.
 * in the properties pane, select the columns that you wish to group by, then an aggregation functions and the column to aggregate. 
-* for example if you have a dataset listing customers along with a country column, then if you GroupBy "Country" and select the aggregation function "count", the result will be a dataset with the columns "Country" and "count". If you have a dataset listing customer transactions with columns for "timestamp", "Customer name", "amount", you can find the average sale per customer by doing a GroupBy "Customer name", select aggregation function "avg" and field "amount".
+* for example if you have a dataset listing customers along with a country column, then you can find the number of customers in each country if you GroupBy "Country" and select the aggregation function "count", the result will be a dataset with the columns "Country" and "count". 
+* If you have a dataset listing customer transactions with columns for "timestamp", "product", "Customer name", "amount", you can find the average sale per customer by doing a GroupBy "Customer name", select aggregation function "avg" and field "amount".
 
 ## Join
 * takes two data flow inputs and generates an output that is an "inner join" of the two data sets.
