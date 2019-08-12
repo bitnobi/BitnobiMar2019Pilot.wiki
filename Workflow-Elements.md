@@ -27,7 +27,7 @@ Below is a summary of the element types. Clicking on the element name will jump 
 | |[Select](#select)| allows filtering out columns and/or filtering rows based on matching conditions (where clause)|
 | |[Union](#union) |concatenates two data sets with the same schema (like SQL Union). |
 |**Result**|| A valid workflow must have one and only one Result. |
-| |[Result](#result)|persists the result of the workflow and allows setting policies to control sharing. |
+| |[Result](#result)|Identifies the end of the workflow. |
 
 Below is a description of each of the element types.
 *** 
