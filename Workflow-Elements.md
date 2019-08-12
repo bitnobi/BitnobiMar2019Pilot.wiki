@@ -26,7 +26,7 @@ Below is a summary of the element types. Clicking on the element name will jump 
 | |[Python](#python)| allows the user to create a Python function to modify the row contents or create new rows. |
 | |[Select](#select)| allows filtering out columns and/or filtering rows based on matching conditions (where clause)|
 | |[Union](#union) |concatenates two data sets with the same schema (like SQL Union). |
-|**Result**|| |
+|**Result**|| A valid workflow must have one and only one Result. |
 | |[Result](#result)|persists the result of the workflow and allows setting policies to control sharing. |
 
 Below is a description of each of the element types.
