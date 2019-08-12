@@ -78,7 +78,7 @@ Only those results where the a policy matches your user attributes will appear i
 * allows changing column datatypes. Some of the datasources may import numeric columns as a "string" datatype which can cause unexpected behaviour in a Select Where clause. 
 
 ## Custom Query
-* allows writing a Javascript function to modify the row contents or creating new columns. This function is executed on a per-row basis.
+* allows writing Javascript code to modify the row contents or create new columns. 
 * in the properties of this element, there is an 'edit' button that pops up a Javascript editor
 * the `Main Code` tab of the editor allows entering Javascript that is executed once for each row of input data. The pre-defined object `row` contains the input data. The object returned by this code becomes a row of output data.
 * here is an example of code that creates a new column "Full Name" from existing column values "first" and "last":
@@ -86,7 +86,7 @@ Only those results where the a policy matches your user attributes will appear i
     row['Full Name'] = row['first'] + ' '+ row['last'];
     return row;
 ```
-* the `Initialize` tab of the editor allows entering Javascript that is executed one prior to the code in `Main Code`. The pre-defined object `Map` can be used to initialize data to be made available when running `Main Code`. The `Map` variable persists between each row execution by `Main Code` and so can be used to aggregate results or generate counters.
+* the `Initialize` tab of the editor allows entering Javascript that is executed once prior to the code in `Main Code`. The pre-defined object `Map` can be used to initialize data to be made available to code running `Main Code`. The `Map` variable persists between each row execution by `Main Code` and so can be used to aggregate results or generate counters.
 * Javascript has fairly powerful [string manipulation functions](https://www.digitalocean.com/community/tutorials/how-to-index-split-and-manipulate-strings-in-javascript) as well as [math operators](https://www.digitalocean.com/community/tutorials/how-to-do-math-in-javascript-with-operators).
 * if a column contains free-form text, string matching can be used to count the occurrence of keywords and generate sentiment-analysis type data.
 
