@@ -5,7 +5,9 @@ This set of tests should be run if Bitnobi is deployed to two servers (or VMs) t
 * get sample csv file from http://demo.bitnobi.com/sample-csv-files/
 
 ### Overview:
-One of the two Bitnobi servers will act as "Originating Bitnobi" and other server as "Remote Bitnobi".
+* One of the two Bitnobi servers will act as "Originating Bitnobi" and other server as "Remote Bitnobi".
+* Remote Bitnobi must have access to the Local Bitnobi URL. For example if local bitnobi is behind a NAT, then the remote bitnobi must be behind the same NAT.
+* For test purposes it is OK to use your laptop for running local Bitnobi, but you must use your public IP address (e.g. 192.168.86.214) in the browser URL and not localhost, otherwise remote bitnobi will not be able to send notifications to local bitnobi. 
 
 ### Steps:
 1. Direct a browser to "Remote Bitnobi" and Sign Up a new user with ID "serviceAccount1", then Signout. Record the password used for later reference.
