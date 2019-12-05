@@ -26,6 +26,7 @@ for row in bitnobiInput:
     io.writeOutput(row)
 ```
 This should just pass through the input data, but still exercise the Python infrastructure on the remote Bitnobi. Press `Execute` in the Python editor and you should see the output on in the Console pane. Then press `Save` to exit the Python editor. Now press `Apply` for the Python element and the Preview data should be populated.
+
 9. Drag a `Data Mover` element onto the canvas, attach it to the `Python` element, and press `Apply` for the `Data Mover` element. Preview data should be populated.
 10. Drag an `Importer` element onto the canvas and upload the sample file "out100.csv" then press `Apply`. Preview data should be populated.
 11. Drag a `Union` element onto the canvas and connect the `Data Mover` and `Importer` as inputs then press `Apply`. Preview data should be populated.
